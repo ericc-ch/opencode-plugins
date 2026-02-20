@@ -32,7 +32,7 @@
     "release": "pnpm publish --access public"
   },
   "dependencies": {
-    "hono": "^4.9.0"
+    "hono": "^4.11.10"
   },
   "devDependencies": {
     "@types/react": "^19.1.9",
